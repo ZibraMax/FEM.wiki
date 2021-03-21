@@ -4,4 +4,4 @@ Welcome to the FEM wiki!
 
 [Examples](https://github.com/ZibraMax/FEM/wiki/Examples)
 
-[Docs](https://github.com/ZibraMax/FEM)
+[Docs](https://zibramax.github.io/FEM/)

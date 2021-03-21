@@ -2,6 +2,6 @@ Welcome to the FEM wiki!
 
 [Roadmap](https://github.com/ZibraMax/FEM/wiki/Roadmap)
 
-Examples
+[Examples](https://github.com/ZibraMax/FEM/wiki/Examples)
 
 Docs
